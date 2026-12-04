@@ -48,7 +48,7 @@ Open the project in an IDE with Maven support and run `org.example.Main`, or bui
 
 ## Author
 
-**Gabriel Valentim Xavier de Arruda**, Fullstack developer specialized in Frontend.
+**Gabriel Valentim Xavier de Arruda**, Full Stack software developer and Tech Lead, focused on Frontend.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)
